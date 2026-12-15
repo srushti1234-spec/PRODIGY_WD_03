@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic-Tac-Toe Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+        <h1>Tic-Tac-Toe</h1>
+
+        <div class="setup">
+            <label for="gameMode">Choose Game Mode:</label>
+            <select id="gameMode">
+                <option value="two">Two Players</option>
+                <option value="ai">Play Against AI</option>
+            </select>
+
+            <input type="text" id="playerX" placeholder="Enter Player X name">
+            <input type="text" id="playerO" placeholder="Enter Player O name">
+
+            <button id="startBtn">Start Game</button>
+        </div>
+
+        <div id="gameArea" class="hidden">
+            <h2 id="status">Player X's Turn</h2>
+
+            <div class="game-board">
+                <button class="cell"></button>
+                <button class="cell"></button>
+                <button class="cell"></button>
+                <button class="cell"></button>
+                <button class="cell"></button>
+                <button class="cell"></button>
+                <button class="cell"></button>
+                <button class="cell"></button>
+                <button class="cell"></button>
+            </div>
+
+            <button id="restartBtn">Restart Game</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
